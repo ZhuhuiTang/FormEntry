@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>FormEntry · Questionnaire review</title>
+<style>@@STYLE@@
+@@DEMO_STYLE@@</style>
+</head>
+<body>
+<header><div class="wrap bar"><div class="brand"><svg width="34" height="34" viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="currentColor"/><path d="M7 18h5l3-9 5.2 18 3.8-12 1.6 3H29" fill="none" stroke="white" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>FormEntry</div><nav id="tabs"></nav><div class="right" id="language"></div></div></header>
+<main class="wrap">
+<div id="heading"></div>
+<div class="workspace"><aside id="left"></aside><section id="structured" class="panel"></section></div>
+<footer id="caption"></footer></main>
+<dialog id="explain"><div id="infoBody"></div></dialog>
+<div id="live" role="status" class="sr-only"></div>
+<script>@@LIB@@</script>
+<script>
+'use strict';
+const fields=@@FIELDS@@,icons=@@ICONS@@;
+@@RULES@@
+@@SHEETS@@
+@@DEMO@@
+</script><!--
+@@LICENSE@@
+--></body></html>
