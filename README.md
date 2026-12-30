@@ -2,7 +2,7 @@
 
 **From spoken responses to structured questionnaire data**
 
-[Try the bilingual demo](https://zhuhuitang.github.io/FormEntry/) · [Project background](https://zhuhuitang.github.io/projects/questionnaire-data-entry-tool/)
+[Project background](https://zhuhuitang.github.io/projects/questionnaire-data-entry-tool/)
 
 FormEntry helps researchers review how an interview response becomes a spreadsheet value. Select a phrase to find the corresponding field, inspect a calculation, or flag an ambiguous answer before exporting to Excel.
 
